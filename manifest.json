@@ -3805,9 +3805,6 @@
     "hearings_with_districts.Rds": {
       "checksum": "d32423c04d9a4552bbdec6e48068a7bc"
     },
-    "interim_latest_files_w_text.parquet": {
-      "checksum": "37a2b19172d0606edd42f6489f6a163c"
-    },
     "new_hearings_with_districts.Rds": {
       "checksum": "b4e74e7ebc8df27bec6bcd4f752191a6"
     },
