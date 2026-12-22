@@ -3724,6 +3724,9 @@
     "data/Agenda_3476.pdf": {
       "checksum": "84a93bc1f5a2719ea0fafe7d6f1f3117"
     },
+    "data/Agenda_3485.pdf": {
+      "checksum": "509edc6daf72b9232600f3856a31491f"
+    },
     "data/Agenda_4850.pdf": {
       "checksum": "2ff60bf3d84764f77dbfadd0d6660668"
     },
@@ -3770,10 +3773,10 @@
       "checksum": "d41d8cd98f00b204e9800998ecf8427e"
     },
     "districts_sf.Rds": {
-      "checksum": "36cdb45955d0d6842123c33a2eeabf44"
+      "checksum": "573bc1100f54f07f3e161e0569e87bc6"
     },
     "districts_wgs84.Rds": {
-      "checksum": "3d319d2201c34a69e724698519f630c2"
+      "checksum": "9ee22740f78e6cdf493f7345613684cd"
     },
     "Dockerfile": {
       "checksum": "45cc92546c12b1ab1e6672f40d2a6087"
@@ -3809,16 +3812,19 @@
       "checksum": "553d0aa1fced84d4257455fe36356242"
     },
     "hearings_clean.Rds": {
-      "checksum": "b4acf9efd20c8610e618dd45f948bb68"
+      "checksum": "e8edec8f4df8a0e45785258acb7a23d0"
     },
     "hearings_with_districts.Rds": {
-      "checksum": "0d5c2750715503b77679fa60fd7de661"
+      "checksum": "c64d2dfb16b4df0341f6a01c33b1686e"
+    },
+    "interim_latest_files_w_text.parquet": {
+      "checksum": "4c7be67db7a3c07576f79d05a734c677"
     },
     "new_hearings_with_districts.Rds": {
-      "checksum": "d6fe887d3a48ed1a1369783918b75280"
+      "checksum": "3f454b50a9a85def8a3115d624fee29f"
     },
     "previous_results.Rds": {
-      "checksum": "4ad70fd316e85af1b7fbc68dfcaaa8fc"
+      "checksum": "c876fd910559a4bb3e825cf3fb18cbdf"
     },
     "README.md": {
       "checksum": "594ecf78f6a93118e08f61bb87ea85ef"
