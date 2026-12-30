@@ -3823,14 +3823,11 @@
     "hearings_with_districts.Rds": {
       "checksum": "bde7de1bf1a343be5672b98e49a63b97"
     },
-    "interim_latest_files_w_text.parquet": {
-      "checksum": "a6abd4a4fd6fc52d5ae43f99532cb512"
-    },
     "new_hearings_with_districts.Rds": {
       "checksum": "98feea99daadb1d82f695727f0a2bc3c"
     },
     "previous_results.Rds": {
-      "checksum": "680dcbbcad839a4874cf6da16f71d2d6"
+      "checksum": "acaa94298f1bc65116852cc5cefea2b0"
     },
     "README.md": {
       "checksum": "594ecf78f6a93118e08f61bb87ea85ef"
